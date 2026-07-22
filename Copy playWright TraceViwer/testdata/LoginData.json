@@ -1,0 +1,40 @@
+[
+    {
+        "label":" right credentials",
+        "username":"admin",
+        "password":"Abcd@123",
+        "status":"valid"
+
+    },
+    {
+        "label":" wrong username",
+        "username":"rahul",
+        "password":"admin",
+        "status":"invalid"
+
+
+    },
+    {
+        "label":" wrong password",
+        "username":"admin",
+        "password":"abcdef",
+        "status":"invalid"
+
+    },
+    {
+        "label":" blank username",
+        "username":"",
+        "password":"admin",
+        "status":"invalid"
+
+    },
+    {
+        "label":" blank password",
+        "username":"admin",
+        "password":"",
+        "status":"invalid"
+
+    }
+  ]  
+
+
