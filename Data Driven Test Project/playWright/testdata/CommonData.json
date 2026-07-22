@@ -1,0 +1,19 @@
+{
+
+    "login":{
+        "username":"admin",
+        "password":"Abcd@123"
+
+    },
+
+    "createLeadData" : {
+        "firstName" : "Rahul",
+        "lastName" : "Yadav",
+        "title" : "Mr.",
+        "company" : "HCL",
+        "phone":"9876543210"
+
+    } 
+
+
+}
